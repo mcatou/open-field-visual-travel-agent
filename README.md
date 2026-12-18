@@ -6,7 +6,8 @@ Built for the ClickHouse × Trigger.dev AI Hackathon 2026.
 
 ## Demo
 
-- [Try the live app](https://tokyo-route-atlas.sres02301.workers.dev/)
+- [View the interactive route map and store details](docs/images/open-field-map-evidence-view.png) (screenshot)
+- [View a three-stop itinerary with walking times](docs/images/open-field-route-plan.png) (screenshot)
 
 Try Open Field with a request like:
 
