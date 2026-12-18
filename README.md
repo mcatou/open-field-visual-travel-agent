@@ -7,7 +7,6 @@ Built for the ClickHouse × Trigger.dev AI Hackathon 2026.
 ## Demo
 
 - [Try the live app](https://tokyo-route-atlas.sres02301.workers.dev/)
-- [Loom demo](https://www.loom.com/share/4561a55985e1479cbe74cbe8221c9564)
 
 Try Open Field with a request like:
 
